@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo App</h1>
+    <form id="form">
+      <label >Item Name:</label>
+      <input type="text" id="name" required>
+
+      <label>Quantity:</label>
+      <input type="number" id="qty" required>
+
+      <label>Profile:</label>
+      <input type="url" id="url" placeholder="enter image">
+
+      <button type="submit">Add</button>
+       
+    </form>
+
+    <h2>Todo List</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Item Name</th>
+          <th>Quantity</th>
+          <th>Profile</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+       
+        <!-- Data will be populated here -->
+      </tbody>
+    </table>
+  </div>
+
+  <script src="index2.js"></script>
+</body>
+</html>
